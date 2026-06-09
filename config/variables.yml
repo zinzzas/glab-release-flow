@@ -1,0 +1,6 @@
+base_dir: "/Users/jongpillee/CJONS_Project/2025_Foodville/glab-release-flow"
+project_dir: "/Users/jongpillee/CJONS_Project/2025_Foodville"
+teams_webhook_url: "https://defaultee6af5c5684f45399eb664793af080.27.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/3086f94178f746a0bb91778dfd39ef96/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=RwuiJomtxziKLEDlIe532VM2vltVdLi1kvERb1acb8o"
+teams_template_file: "teams_card_template.json"
+base_projects:
+  - "api-server"
